@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
 import { Button, TouchableOpacity, View, Text, StyleSheet } from 'react-native';
 import { ThemeContext } from '../../context/ThemeContext';
-import { useNavigation } from '@react-navigation/native';
+// import { useNavigation } from '@react-navigation/native';
 
 // const navigation = useNavigation();
 

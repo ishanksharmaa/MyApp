@@ -1,6 +1,6 @@
 import React from 'react';
 import { TouchableOpacity, View, Text } from 'react-native';
-import { ICON_TYPES, TCON_TYPES } from '../../constants/IconTypes';
+import { ICON_TYPES } from '../../constants/IconTypes';
 
 export default function Icon({
     type = "ionicons",
